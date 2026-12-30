@@ -195,7 +195,9 @@ export default function App() {
     });
     const timer = setInterval(() => setNow(Date.now()), 1000);
     const fxTimer = setInterval(() => fetchRates(), 5 * 60 * 1000);
-    return () => {
+    return (
+    <>
+      <TodaysAuctionView listings={listings} formatPrice={formatPrice} />) => {
       socket.off('listings_updated'); socket.off('bid_error'); socket.off('bid_success');
       clearInterval(timer); clearInterval(fxTimer);
     };
