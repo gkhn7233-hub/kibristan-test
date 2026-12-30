@@ -1,3 +1,4 @@
+﻿import TodaysAuctionView from './TodaysAuctionView';
 import { useEffect, useState, type FormEvent } from 'react';
 import { io } from 'socket.io-client';
 import {
