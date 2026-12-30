@@ -1,0 +1,286 @@
+{
+  "users": [
+    {
+      "id": "USR-1797082755253",
+      "fullName": "Gökhan Yıldız",
+      "email": "gkhn7233@gmail.com",
+      "phone": "05056727233",
+      "idNumber": "36020293016",
+      "role": "admin",
+      "isVerified": true,
+      "passwordHash": "$2b$10$C4eggFFhYWNgQTPRsxD57eVkMA2JE8jUOJK2HNfMrIcC.nyelIYvy",
+      "walletBalance": 0,
+      "lockedDeposit": 0,
+      "createdAt": "2026-12-12T13:39:15.253Z",
+      "emailVerified": true,
+      "kycStatus": "approved",
+      "trustScore": 95,
+      "completedDeals": 0,
+      "problematicDeals": 0,
+      "ratingAvg": 0,
+      "ratingCount": 0,
+      "riskNote": "",
+      "auctionEntries": [],
+      "accountType": "individual"
+    },
+    {
+      "id": "USR-1797107353855",
+      "fullName": "sefa yıldız",
+      "email": "gkhnyldz7233@gmail.com",
+      "phone": "5068814733",
+      "idNumber": "65716027352",
+      "role": "user",
+      "emailVerified": false,
+      "emailOtp": "467042",
+      "kycStatus": "rejected",
+      "kycRejectionReason": "Kimlik ve yüz eşleşmedi.",
+      "idDocFile": "kyc-1797107353535-134.JPG",
+      "selfieFile": "kyc-1797107353602-934.JPG",
+      "aiReport": {
+        "score": 8,
+        "recommendation": "reject",
+        "engine": "Kıbrıstan AI Bot v2.1",
+        "summary": "Kimlik belgesi ile selfie aynı dosya olduğu için bot tarafından uyumsuz işaretlendi.",
+        "checks": [
+          {
+            "ok": false,
+            "text": "KRİTİK UYARI: Kimlik ön yüzü ve selfie için birebir aynı fotoğraf dosyası yüklenmiş!"
+          }
+        ],
+        "analyzedAt": "2026-12-12T20:29:13.855Z"
+      },
+      "isVerified": false,
+      "passwordHash": "$2b$10$bHszssjXgcb82mxSaRgUpOO6fgJHsQlAOxJkVTnfcEyCBfVTRbk9q",
+      "walletBalance": 0,
+      "lockedDeposit": 0,
+      "trustScore": null,
+      "completedDeals": 0,
+      "problematicDeals": 0,
+      "ratingAvg": 0,
+      "ratingCount": 0,
+      "riskNote": "",
+      "createdAt": "2026-12-12T20:29:13.855Z",
+      "auctionEntries": [],
+      "accountType": "individual"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "LOG-1797107408737-197",
+      "userId": "USR-1797082755253",
+      "action": "KYC_REDDEDILDI",
+      "details": "sefa yıldız KYC kararı: rejected",
+      "amountGbp": 0,
+      "ip": "::1",
+      "timestamp": "2026-12-12T20:30:08.737Z"
+    },
+    {
+      "id": "LOG-1797107353855-952",
+      "userId": "USR-1797107353855",
+      "action": "KAYIT_VE_AI_ANALIZ",
+      "details": "Üyelik başvurusu (gkhnyldz7233@gmail.com) — AI Bot Skoru: %8 (reject). Durum: pending",
+      "amountGbp": 0,
+      "ip": "::1",
+      "timestamp": "2026-12-12T20:29:13.855Z"
+    },
+    {
+      "id": "LOG-1797107027448-558",
+      "userId": "USR-1797082755253",
+      "action": "OTURUM_ACMA",
+      "details": "Güvenli giriş yapıldı.",
+      "amountGbp": 0,
+      "ip": "::1",
+      "timestamp": "2026-12-12T20:23:47.448Z"
+    },
+    {
+      "id": "LOG-1797082755253-402",
+      "userId": "USR-1797082755253",
+      "action": "KAYIT_OLUSTURMA",
+      "details": "Yeni üye kaydı yapıldı (gkhn7233@gmail.com, Kimlik: 36020293016)",
+      "amountGbp": 0,
+      "ip": "::1",
+      "timestamp": "2026-12-12T13:39:15.253Z"
+    }
+  ],
+  "listings": [
+    {
+      "id": "KBR-10482",
+      "type": "auction",
+      "status": "completed",
+      "title": "2019 Mercedes-Benz C200 AMG - Japonya İthal",
+      "category": "Otomobil",
+      "district": "Girne",
+      "priceGbp": 19400,
+      "year": 2019,
+      "km": 68000,
+      "steering": "Sağ Direksiyon",
+      "customs": "Gümrüklü",
+      "plate": "Normal Plaka",
+      "sellerType": "Galeri",
+      "sellerName": "Girne Premium Motors",
+      "image": "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=800&q=80"
+      ],
+      "endTime": 1797091358323,
+      "bids": [],
+      "winner": null,
+      "dealOutcome": "pending_delivery",
+      "aiValuation": {
+        "engine": "Kıbrıstan AI Piyasa Değerleme Robotu v3.0",
+        "minGbp": 22030,
+        "estimatedGbp": 24210,
+        "maxGbp": 26390,
+        "marketPosition": "Piyasa En Düşük Değerinin Altında (%20 Fırsat)",
+        "positionColor": "#15803d",
+        "priceDiffPct": -20,
+        "comparableCount": 24,
+        "factors": [
+          "Premium segment KKTC galeri ve ithal araç emsalleri incelendi",
+          "2019 model yılı amortisman ve KKTC ithalat yaş katsayısı uygulandı",
+          "KKTC gümrüklü ve kayıtlı plaka emsal değeri hesaplandı",
+          "Sağ direksiyon (KKTC standart sürüş uyumu) likidite avantajı eklendi"
+        ],
+        "evaluatedAt": "2026-12-12T22:22:58.611Z"
+      },
+      "liveShowcase": {
+        "isOneTime": true,
+        "date": "2026-12-13",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "channel": "Platform Canlı Yayın & WhatsApp Görüntülü",
+        "note": "Satıcı tarafından belirlenen saat aralığında 1 kerelik canlı ürün incelemesi yapılacaktır.",
+        "status": "scheduled",
+        "rsvpUsers": []
+      },
+      "escrowTerms": {
+        "tierName": "Kademe 3 (£7,500 – £19,999)",
+        "sellerBlockRatePct": 2,
+        "sellerCommRatePct": 2,
+        "sellerBlockGbp": 388,
+        "sellerCommGbp": 388,
+        "buyerDepositRatePct": 3,
+        "buyerCommRatePct": 2,
+        "buyerDepositGbp": 582,
+        "buyerCommGbp": 388
+      }
+    },
+    {
+      "id": "KBR-10485",
+      "type": "auction",
+      "status": "completed",
+      "title": "2021 BMW 320i M Sport - Hatasız",
+      "category": "Otomobil",
+      "district": "Lefkoşa",
+      "priceGbp": 24500,
+      "year": 2021,
+      "km": 41000,
+      "steering": "Sağ Direksiyon",
+      "customs": "Gümrüklü",
+      "plate": "Normal Plaka",
+      "sellerType": "Sahibinden",
+      "sellerName": "Kemal Y.",
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80"
+      ],
+      "endTime": 1797086558323,
+      "bids": [],
+      "winner": null,
+      "dealOutcome": "pending_delivery",
+      "aiValuation": {
+        "engine": "Kıbrıstan AI Piyasa Değerleme Robotu v3.0",
+        "minGbp": 25450,
+        "estimatedGbp": 27970,
+        "maxGbp": 30490,
+        "marketPosition": "Piyasa En Düşük Değerinin Altında (%12 Fırsat)",
+        "positionColor": "#15803d",
+        "priceDiffPct": -12,
+        "comparableCount": 24,
+        "factors": [
+          "Premium segment KKTC galeri ve ithal araç emsalleri incelendi",
+          "2021 model yılı amortisman ve KKTC ithalat yaş katsayısı uygulandı",
+          "KKTC gümrüklü ve kayıtlı plaka emsal değeri hesaplandı",
+          "Sağ direksiyon (KKTC standart sürüş uyumu) likidite avantajı eklendi"
+        ],
+        "evaluatedAt": "2026-12-12T22:22:58.611Z"
+      },
+      "liveShowcase": {
+        "isOneTime": true,
+        "date": "2026-12-13",
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "channel": "Platform Canlı Yayın & WhatsApp Görüntülü",
+        "note": "Satıcı tarafından belirlenen saat aralığında 1 kerelik canlı ürün incelemesi yapılacaktır.",
+        "status": "scheduled",
+        "rsvpUsers": []
+      },
+      "escrowTerms": {
+        "tierName": "Kademe 4 (£20,000 – £49,999)",
+        "sellerBlockRatePct": 1.5,
+        "sellerCommRatePct": 1.5,
+        "sellerBlockGbp": 368,
+        "sellerCommGbp": 368,
+        "buyerDepositRatePct": 2.2,
+        "buyerCommRatePct": 1.5,
+        "buyerDepositGbp": 539,
+        "buyerCommGbp": 368
+      }
+    },
+    {
+      "id": "KBR-10490",
+      "type": "standard",
+      "status": "active",
+      "title": "2020 Toyota C-HR Hybrid - Liman Teslim",
+      "category": "Arazi, SUV & Pickup",
+      "district": "Gazimağusa",
+      "priceGbp": 14800,
+      "year": 2020,
+      "km": 52000,
+      "steering": "Sağ Direksiyon",
+      "customs": "Gümrüksüz (Liman)",
+      "plate": "Kayıtsız",
+      "sellerType": "Galeri",
+      "sellerName": "Mağusa Liman Oto",
+      "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80"
+      ],
+      "aiValuation": {
+        "engine": "Kıbrıstan AI Piyasa Değerleme Robotu v3.0",
+        "minGbp": 10140,
+        "estimatedGbp": 11140,
+        "maxGbp": 12140,
+        "marketPosition": "Piyasa Üst Bandının Üzerinde (+%33)",
+        "positionColor": "#b45309",
+        "priceDiffPct": 33,
+        "comparableCount": 39,
+        "factors": [
+          "KKTC yüksek likiditeli Japon/Avrupa araç piyasası baz alındı",
+          "2020 model yılı amortisman ve KKTC ithalat yaş katsayısı uygulandı",
+          "Gümrüksüz / Liman teslim statüsü nedeniyle gümrük vergisi payı düşüldü",
+          "Sağ direksiyon (KKTC standart sürüş uyumu) likidite avantajı eklendi"
+        ],
+        "evaluatedAt": "2026-12-12T22:22:58.611Z"
+      },
+      "escrowTerms": {
+        "tierName": "Kademe 3 (£7,500 – £19,999)",
+        "sellerBlockRatePct": 2,
+        "sellerCommRatePct": 2,
+        "sellerBlockGbp": 296,
+        "sellerCommGbp": 296,
+        "buyerDepositRatePct": 3,
+        "buyerCommRatePct": 2,
+        "buyerDepositGbp": 444,
+        "buyerCommGbp": 296
+      }
+    }
+  ],
+  "reviews": [],
+  "settings": {
+    "aiAutoApprove": false,
+    "aiThreshold": 80
+  },
+  "transactions": [],
+  "sellerApplications": []
+}
