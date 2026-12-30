@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { X, ShieldCheck, AlertTriangle, CheckCircle2 } from 'lucide-react';
 
-const API_URL = 'http://localhost:4000';
+const API_URL = 'https://kibristan-test.onrender.com';
 
 interface ReputationModalProps {
   targetUserId: string;

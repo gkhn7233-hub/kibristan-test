@@ -13,7 +13,7 @@ import { ListingCreateModal } from './ListingCreateModal';
 import { VehicleValuationView } from './VehicleValuationView';
 import { PlatformHero, PlatformBottomSections, LEGAL_DOCS } from './PlatformSections';
 
-const API_URL = 'http://localhost:4000';
+const API_URL = 'https://kibristan-test.onrender.com';
 const socket = io(API_URL);
 
 interface CategoryGroup {

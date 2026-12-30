@@ -1,7 +1,7 @@
 import { useEffect, useState, type FormEvent, type ChangeEvent } from 'react';
 import { X, Upload, Bot, Calendar, Clock, CheckCircle2, Trash2, ShieldAlert } from 'lucide-react';
 
-const API_URL = 'http://localhost:4000';
+const API_URL = 'https://kibristan-test.onrender.com';
 
 const FALLBACK_CATALOG: Record<string, Record<string, { trims: string[]; baseNewGbp: number; baseUsedGbp: number; category?: string }>> = {
   'Toyota': {

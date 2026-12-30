@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Bot, Car, Sparkles, ArrowLeft } from 'lucide-react';
 
-const API_URL = 'http://localhost:4000';
+const API_URL = 'https://kibristan-test.onrender.com';
 
 const FALLBACK_CATALOG: Record<string, Record<string, { trims: string[]; baseNewGbp: number; baseUsedGbp: number }>> = {
   'Toyota': {

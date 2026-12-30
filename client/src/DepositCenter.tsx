@@ -3,7 +3,7 @@ import {
   CreditCard, Building2, ShieldCheck, Lock, Copy, Check, Receipt, CheckCircle2, Clock, AlertCircle, ArrowRightLeft, Car
 } from 'lucide-react';
 
-const API_URL = 'http://localhost:4000';
+const API_URL = 'https://kibristan-test.onrender.com';
 
 type CurrencyCode = 'GBP' | 'TRY' | 'EUR' | 'USD';
 
