@@ -5,7 +5,7 @@ import {
   User, Wallet, LogOut, Lock, FileText, ShieldAlert,
   Trash2, Mail, Eye, Home, Wrench, ShoppingBag, Cog,
   Hammer, ChevronDown, ChevronUp, Leaf, Award, Bot, RefreshCw, CreditCard,
-  BookOpen, CheckCircle2, Video, TrendingUp, Scale, Store
+  BookOpen, CheckCircle2, TrendingUp, Scale, Store
 } from 'lucide-react';
 import { ReputationModal } from './ReputationModal';
 import { DepositCenter } from './DepositCenter';
@@ -505,7 +505,7 @@ export default function App() {
           </aside>
           <div>
             {dashTab === 'finance' ? (
-              <DepositCenter user={user} token={token} isFullyApproved={isFullyApproved} transactions={transactions} listings={listings} initialListing={depositTargetListing} fxRates={fxRates} onRefresh={() => fetchUserData(token)} />
+              <DepositCenter user={user} token={token} isFullyApproved={isFullyApproved} transactions={transactions} listings={listings} initialListing={depositTargetListing} onRefresh={() => fetchUserData(token)} />
             ) : dashTab === 'kyc' ? (
               <div style={{ background: '#fff', border: '1px solid #e2e8f0', borderRadius: 10, padding: 18, display: 'flex', flexDirection: 'column', gap: 12 }}>
                 <div><Mail size={16} /> E-posta: {user.emailVerified ? 'Onaylı ✓' : 'Bekliyor'} {devOtpHint && <strong>(Kod: {devOtpHint})</strong>}</div>
